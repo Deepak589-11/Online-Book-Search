@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="library-bg-container">
+        <h1 class="text-center text-white mb-4">Library Management</h1>
+
+        <!-- Input Field -->
+        <div class="d-flex justify-content-center mb-3">
+            <input type="search" id="searchInput" class="form-control w-50" placeholder="Type book title" />
+        </div>
+
+        <!-- Spinner (hidden initially) -->
+        <div id="spinner" class="text-center d-none">
+            <div class="spinner-border text-light" role="status"></div>
+        </div>
+
+        <!-- Results Container -->
+        <div id="searchResults" class="results-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
